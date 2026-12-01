@@ -1,0 +1,6 @@
+# Generado con la frase: 2077
+Prueba 67kg 199L
+Llanta_remolque 9kg 45L $950 4u
+Motor_electrico_arrastre 14kg 62L $3810 5u
+Ancla_galvanizada_10kg 9kg 11L $770 2u
+Caja_control_remoto 4kg 14L $1240 2u
